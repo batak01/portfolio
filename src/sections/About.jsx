@@ -129,7 +129,7 @@ export default function About() {
               mb-6"
           >
 
-            I am a Software Engineer with a strong background in System Integration and Software Quality Assurance, bringing over 4 years of experience in building, testing, and improving enterprise application systems.
+            I am a Software Engineer with a strong background in System Integration and Software Quality Assurance, with 5+ years of experience in building, testing, and improving enterprise application systems.
 
             My experience spans across banking, financial services, and insurance industries, where I have worked on system integration, Core Banking System support, API validation, software testing, and application quality improvement.
 
