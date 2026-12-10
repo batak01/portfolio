@@ -183,7 +183,7 @@ export default function About() {
           </div>
 
           <a
-            href="/new-resume-pebrin-pardede-en.v1.0.pdf"
+            href="/new-resume-pebrin-pardede-en.v1.1.pdf"
             download
             className="px-6 py-3 bg-white text-black rounded-xl font-semibold hover:bg-gray-200 transition">
             Download CV
